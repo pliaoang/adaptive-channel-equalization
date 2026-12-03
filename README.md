@@ -78,7 +78,7 @@ With DFE and Data Reuse this breaks down (“mismatch”): on channel 3 at high 
 
 ## Usage
 
-Requires MATLAB with the Communications Toolbox (`pskdemod`). Put the course data file `project_data2024.mat` (not included) in `matlab/`, then run:
+Requires MATLAB with the Communications Toolbox (`pskdemod`). The course data file `project_data2024.mat` is in `matlab/`. Run:
 
 ```matlab
 cd matlab
@@ -95,5 +95,6 @@ matlab/NLMS_DFE.m, RLS_DFE.m                  decision feedback equalizers
 matlab/data_reused_NLMS.m, data_reused_RLS.m  data-reuse variants
 matlab/main_*.m                               per-channel parameters and experiments
 matlab/calculate_ser_ber.m, visualization.m   QPSK SER/BER and constellation plots
+matlab/project_data2024.mat                   received training and data sequences for the three channels
 docs/figures/                                 figures from the project report
 ```
